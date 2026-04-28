@@ -8,9 +8,9 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "/home/steph/Projects/ARDUINO/first/include",
-                "/home/steph/Projects/ARDUINO/first/src",
-                "/home/steph/Projects/ARDUINO/first/.pio/libdeps/uno/Servo/src",
+                "/home/steph/Projects/ARDUINO/arm-plotter-v1/include",
+                "/home/steph/Projects/ARDUINO/arm-plotter-v1/src",
+                "/home/steph/Projects/ARDUINO/arm-plotter-v1/.pio/libdeps/uno/Servo/src",
                 "/home/steph/.platformio/packages/framework-arduino-avr/cores/arduino",
                 "/home/steph/.platformio/packages/framework-arduino-avr/variants/standard",
                 "/home/steph/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
@@ -23,9 +23,9 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "/home/steph/Projects/ARDUINO/first/include",
-                    "/home/steph/Projects/ARDUINO/first/src",
-                    "/home/steph/Projects/ARDUINO/first/.pio/libdeps/uno/Servo/src",
+                    "/home/steph/Projects/ARDUINO/arm-plotter-v1/include",
+                    "/home/steph/Projects/ARDUINO/arm-plotter-v1/src",
+                    "/home/steph/Projects/ARDUINO/arm-plotter-v1/.pio/libdeps/uno/Servo/src",
                     "/home/steph/.platformio/packages/framework-arduino-avr/cores/arduino",
                     "/home/steph/.platformio/packages/framework-arduino-avr/variants/standard",
                     "/home/steph/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
